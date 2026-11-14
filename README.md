@@ -25,4 +25,4 @@ Computer Science @ **Bluefield State University** (B.S., May 2027) · Software e
 
 ### Reach me
 
-[LinkedIn](https://www.linkedin.com/in/sampson-anaba/) · [Portfolio](https://sampsonanaba-portfolio.netlify.app/) · sampson.anaba.y@gmail.com · Open to **New Grad 2027 SWE** roles anywhere in the US (happy to relocate)
+[LinkedIn](https://www.linkedin.com/in/sampson-anaba/) · [Portfolio](https://yine-eng.github.io) · sampson.anaba.y@gmail.com · Open to **New Grad 2027 SWE** roles anywhere in the US (happy to relocate)
