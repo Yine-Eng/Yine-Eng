@@ -10,9 +10,11 @@ Computer Science @ **Bluefield State University** (B.S., May 2027) · Software e
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**RelayCRM**](https://github.com/Yine-Eng/relaycrm) · [live](https://relaycrm-demo.netlify.app) | Multi-tenant CRM API. Tenant isolation in three layers down to PostgreSQL row-level security, If-Match optimistic locking, an append-only audit trail and race-proof follow-up tasks. 170 integration tests on real Postgres. | Java 21 · Spring Boot · PostgreSQL · React · TypeScript · Docker |
 | [**Beyond Blue**](https://github.com/Yine-Eng/beyond-blue) · [live](https://beyond-blue-vert.vercel.app) | 100-day transition platform for graduating seniors, with student, mentor and staff roles, audited micro-grant reviews and PDF launch files. Built for the Disney on the Yard Innovation Challenge 2026. | Next.js · TypeScript · Supabase (Postgres RLS) · Playwright · pgTAP · Vercel |
 | [**Splitter**](https://github.com/Yine-Eng/splitter) | REST backend for group expense splitting: cent-exact splits, balances, a 4-state settlement workflow, admin controls and reminders. I built the backend for a team course project. | Java · Spring Boot · Spring Security · JWT · Hibernate |
-| [**E-DOC**](https://github.com/Yine-Eng/emergency-doctor-) | Mobile app for emergency reporting and first-aid guidance. | React Native (Expo) · Node.js · Express · MongoDB |
+
+🔭 **Now building:** *airlock*, a guardrail proxy for AI agents' MCP tool calls. A declarative policy allows, denies or holds each call for human approval, and every decision goes into a hash-chained audit log. Repo goes public with v0.1.
 
 ### Tools I use
 
