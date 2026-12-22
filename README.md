@@ -4,7 +4,7 @@ Computer Science @ **Bluefield State University** (B.S., May 2027) · Software e
 
 - 🏦 **Software Engineering Intern @ Morgan Stanley** (2026). Built a Java/Spring Boot service where an LLM interprets natural-language trade-change requests but has no authority to apply them. Added a deterministic governance layer (field allowlist, contradiction withholding, no-op suppression) and validated it with 600+ automated tests.
 - 💳 **Software Engineering Intern @ Intuit Credit Karma** (2025). Scala/Finagle tooling for offer-ranking tests on Google Spanner, plus an AI Slackbot for on-call support.
-- 🎓 President, Students Today Alumni Tomorrow · VP, International Student Organization · ColorStack · CodePath
+- 🎓 Former President, Students Today Alumni Tomorrow · Former VP, International Student Organization · ColorStack · CodePath
 
 ### Featured
 
@@ -14,7 +14,7 @@ Computer Science @ **Bluefield State University** (B.S., May 2027) · Software e
 | [**Beyond Blue**](https://github.com/Yine-Eng/beyond-blue) · [live](https://beyond-blue-vert.vercel.app) | 100-day transition platform for graduating seniors, with student, mentor and staff roles, audited micro-grant reviews and PDF launch files. Built for the Disney on the Yard Innovation Challenge 2026. | Next.js · TypeScript · Supabase (Postgres RLS) · Playwright · pgTAP · Vercel |
 | [**Splitter**](https://github.com/Yine-Eng/splitter) | REST backend for group expense splitting: cent-exact splits, balances, a 4-state settlement workflow, admin controls and reminders. I built the backend for a team course project. | Java · Spring Boot · Spring Security · JWT · Hibernate |
 
-🔭 **Now building:** *airlock*, a guardrail proxy for AI agents' MCP tool calls. A declarative policy allows, denies or holds each call for human approval, and every decision goes into a hash-chained audit log. Repo goes public with v0.1.
+🔭 **Now building:** [airlock](https://github.com/Yine-Eng/airlock), a guardrail proxy for AI agents' MCP tool calls. A declarative policy allows, denies or holds each call for human approval. Next: a hash-chained audit log.
 
 ### Tools I use
 
