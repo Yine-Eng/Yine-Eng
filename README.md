@@ -14,7 +14,7 @@ Computer Science @ **Bluefield State University** (B.S., May 2027) · Software e
 | [**Beyond Blue**](https://github.com/Yine-Eng/beyond-blue) · [live](https://beyond-blue-vert.vercel.app) | 100-day transition platform for graduating seniors, with student, mentor and staff roles, audited micro-grant reviews and PDF launch files. Built for the Disney on the Yard Innovation Challenge 2026. | Next.js · TypeScript · Supabase (Postgres RLS) · Playwright · pgTAP · Vercel |
 | [**Splitter**](https://github.com/Yine-Eng/splitter) | REST backend for group expense splitting: cent-exact splits, balances, a 4-state settlement workflow, admin controls and reminders. I built the backend for a team course project. | Java · Spring Boot · Spring Security · JWT · Hibernate |
 
-🔭 **Now building:** [airlock](https://github.com/Yine-Eng/airlock), a guardrail proxy for AI agents' MCP tool calls. A declarative policy allows, denies or holds each call for human approval. Next: a hash-chained audit log.
+🔭 **Now building:** [airlock](https://github.com/Yine-Eng/airlock), a guardrail proxy for AI agents' MCP tool calls. A declarative policy allows, denies or holds each call for human approval. Every decision is written to a hash-chained audit log before the call goes through, and one command checks the log for tampering.
 
 ### Tools I use
 
